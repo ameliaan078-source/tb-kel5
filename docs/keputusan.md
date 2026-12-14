@@ -8,6 +8,7 @@
 
 ## 1. Cek Regulasi
 
+
 Sistem E-Learning SMK direncanakan untuk sekitar 850 pengguna, terdiri dari 800 siswa dan 50 guru. Sistem mengelola data pengguna, materi, video, tugas, jawaban ujian, dan nilai sehingga perlindungan data menjadi kebutuhan utama.
 
 | Aspek | Hal yang perlu diperhatikan |
