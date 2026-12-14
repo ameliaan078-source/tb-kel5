@@ -145,6 +145,7 @@ Estimasi ini merupakan perbandingan awal, bukan penawaran harga atau tagihan pas
 
 Spesifikasi VM yang tersedia dapat memiliki RAM lebih besar daripada hasil perhitungan. Kapasitas akhir harus divalidasi melalui pengujian beban.
 
+
 ### 7.3 Estimasi Compute
 
 Harga per jam yang digunakan sebagai asumsi perhitungan:
